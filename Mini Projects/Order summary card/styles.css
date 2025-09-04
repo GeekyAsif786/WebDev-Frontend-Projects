@@ -1,0 +1,207 @@
+/* Reset & Base */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px; /* Root font size for scalable units */
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to right, #2C5364, #203A43, #0F2027);
+  padding: 1rem;
+  overflow: hidden;
+}
+
+/* Card */
+.card {
+  width: 40%;
+  max-width: 500px;
+  min-width: 280px;
+  height: auto;
+  background-color: aliceblue;
+  border-radius: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Card Header Image */
+#pic {
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  position: relative;
+  top: -1rem;
+  object-fit: cover;
+}
+
+/* Plan Info Section */
+.planinfo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 1rem;
+}
+
+.planbox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-radius: 0.5rem;
+  width: 80%;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(to right, #6dd5ed, #2193b0);
+}
+
+.planbox a {
+  margin-right: 0.5rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
+.planinfo img {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Payment Button Wrapper */
+.payment {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+/* Payment Button */
+.payment #button {
+  width: 60%;
+  max-width: 220px;
+  cursor: pointer;
+  padding: 0.7rem 0;
+  font-size: 1rem;
+  color: #0a0f0f;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  border-radius: 1em;
+  background-color: cornflowerblue;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset,
+              rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.payment #button:hover {
+  transform: scale(1.1);
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+              rgba(0, 0, 0, 0.12) 0px -12px 30px,
+              rgba(0, 0, 0, 0.12) 0px 4px 6px,
+              rgba(0, 0, 0, 0.17) 0px 12px 13px,
+              rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+/* =========================
+   RESPONSIVENESS
+   ========================= */
+
+/* Large Screens (1200px and below) */
+@media (max-width: 1200px) {
+  .card {
+    width: 50%;
+  }
+
+  .planbox {
+    width: 90%;
+  }
+
+  .payment #button {
+    width: 70%;
+  }
+}
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+  .card {
+    width: 70%;
+    gap: 0.8rem;
+  }
+
+  #pic {
+    max-height: 150px;
+  }
+
+  .planbox {
+    width: 95%;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .planinfo img {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .payment #button {
+    font-size: 0.9rem;
+    width: 80%;
+  }
+}
+
+/* Mobile Devices (480px and below) */
+@media (max-width: 480px) {
+  .container {
+    padding: 0.5rem;
+  }
+
+  .card {
+    width: 90%;
+    gap: 0.6rem;
+  }
+
+  #pic {
+    max-height: 120px;
+  }
+
+  .planbox {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    width: 95%;
+  }
+
+  .planbox a {
+    font-size: 0.8rem;
+    margin: 0;
+  }
+
+  .planinfo img {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+
+  .payment #button {
+    font-size: 0.8rem;
+    width: 90%;
+  }
+}
